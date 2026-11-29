@@ -292,3 +292,4 @@
 2026-11-29 15:00 | BTC-USD | Kurs 59860.30 | abwarten | Konto 965.44 | Anteile 0 | Gesamtwert 965.44
 2026-11-29 16:00 | BTC-USD | Kurs 59912.02 | GEKAUFT 0.016098 | Konto 0.01 | Anteile 0.016098 | Gesamtwert 964.47
 2026-11-29 17:00 | BTC-USD | Kurs 60039.50 | abwarten | Konto 0.01 | Anteile 0.016098 | Gesamtwert 966.53
+2026-11-29 18:00 | BTC-USD | Kurs 59996.04 | abwarten | Konto 0.01 | Anteile 0.016098 | Gesamtwert 965.83
