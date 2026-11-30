@@ -100,16 +100,16 @@
   "hoechst": 333.489990234375
  },
  "BTC-USD": {
-  "konto": 0.03868773914098256,
-  "anteile": 0.015959,
-  "letzter_tag": "2026-11-30 08:00",
+  "konto": 948.4008908885395,
+  "anteile": 0.0,
+  "letzter_tag": "2026-11-30 10:00",
   "einstieg": 59912.01953125,
   "einstieg_tag": "2026-11-29 16:00",
   "einstieg_abstand": 0.4,
   "hoechst": 60569.96875,
-  "fehler": 2,
+  "fehler": 3,
   "vorsicht": 0.2,
-  "nachzug": null,
+  "nachzug": 1.0,
   "lektionen": [
    {
     "von": "2026-11-26 12:00",
@@ -149,6 +149,26 @@
     "typ": "Trend zu Ende",
     "warum": "Der Kurs fiel nach dem Kauf um bis zu 3,6 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
     "gelernt": "Er kauft diese Aktie jetzt erst ab 0,2 % Abstand statt 0,1 %. Diesen Kauf h\u00e4tte er auch mit der neuen Regel gemacht.",
+    "vermieden": false
+   },
+   {
+    "von": "2026-11-29 16:00",
+    "bis": "2026-11-30 09:00",
+    "kauf": 59912.0195,
+    "verkauf": 59484.3984,
+    "erg": -0.91,
+    "dauer": 17,
+    "hoch": 1.1,
+    "tief": -0.99,
+    "abstand": 0.4,
+    "vorher": 0.2,
+    "nachher": 0.2,
+    "nz_vorher": null,
+    "nz_nachher": 1.0,
+    "hebel": "nachzug",
+    "typ": "Gewinn verschenkt",
+    "warum": "Er lag zwischendurch 1,1 % im Plus, hat aber nicht verkauft. Bis \u00d85 unter \u00d820 gefallen war, war der Gewinn wieder weg.",
+    "gelernt": "Er sichert Gewinne jetzt: War er 2,0 % im Plus und f\u00e4llt der Kurs danach 1,0 % unter den H\u00f6chststand, verkauft er. In dieser Runde h\u00e4tte auch das nicht geholfen.",
     "vermieden": false
    }
   ],
