@@ -2,55 +2,55 @@
  "AAPL": {
   "konto": 1998.0017309163622,
   "anteile": -2.852902,
-  "letzter_tag": "2026-12-01 17:30",
+  "letzter_tag": "2026-12-01 19:30",
   "einstieg": 350.1700134277344
  },
  "MSFT": {
   "konto": 1931.2807810611175,
   "anteile": -1.98202,
-  "letzter_tag": "2026-12-01 17:30",
+  "letzter_tag": "2026-12-01 19:30",
   "einstieg": 487.20001220703125
  },
  "NVDA": {
   "konto": 937.0723866492615,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "GOOGL": {
   "konto": 919.297635730878,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "AMZN": {
   "konto": 988.1124093156324,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "JPM": {
   "konto": 976.5453115611487,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "KO": {
   "konto": 1978.7275763858543,
   "anteile": -10.137443,
-  "letzter_tag": "2026-12-01 17:30",
+  "letzter_tag": "2026-12-01 19:30",
   "einstieg": 97.59500122070312
  },
  "XOM": {
   "konto": 992.004921528721,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "GLD": {
   "konto": 979.4490801055747,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:30"
+  "letzter_tag": "2026-12-01 19:30"
  },
  "BTC-USD": {
   "konto": 957.8772372343172,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-01 17:00",
+  "letzter_tag": "2026-12-01 19:00",
   "einstieg": 59484.3984375
  }
 }
