@@ -315,16 +315,16 @@
   ]
  },
  "BTC-USD": {
-  "konto": 988.9856842638015,
-  "anteile": 0.0,
-  "letzter_tag": "2026-12-06 16:00",
-  "einstieg": 44093.62109375,
-  "einstieg_tag": "2026-12-06 04:00",
-  "einstieg_abstand": 0.32,
-  "hoechst": 46447.0,
-  "fehler": 3,
+  "konto": 0.0200209922780914,
+  "anteile": 0.02117,
+  "letzter_tag": "2026-12-06 17:00",
+  "einstieg": 46668.76171875,
+  "einstieg_tag": "2026-12-06 17:00",
+  "einstieg_abstand": 4.14,
+  "hoechst": 46668.76171875,
+  "fehler": 4,
   "vorsicht": 0.1,
-  "nachzug": 1.0,
+  "nachzug": 1.2,
   "lektionen": [
    {
     "von": "2026-11-26 12:00",
@@ -425,13 +425,29 @@
     "warum": "Er lag bis zu 5,3 % im Plus. Als der Kurs 1,0 % unter den H\u00f6chststand fiel, hat er verkauft und 4,0 % behalten.",
     "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,1 % Abstand.",
     "vermieden": false
+   },
+   {
+    "von": "2026-12-06 15:00",
+    "bis": "2026-12-06 17:00",
+    "kauf": 45956.2109,
+    "verkauf": 46668.7617,
+    "erg": -1.55,
+    "dauer": 2,
+    "hoch": 1.55,
+    "tief": 0.0,
+    "abstand": 4.14,
+    "vorher": 0.1,
+    "nachher": 0.1,
+    "nz_vorher": 1.0,
+    "nz_nachher": 1.2,
+    "hebel": "nachzug",
+    "typ": "Zu fr\u00fch gesichert",
+    "warum": "Er hat den Gewinn gesichert, aber der Trend lief weiter. Der Kurs stieg danach noch um 1,6 %, das hat er verpasst.",
+    "gelernt": "Er l\u00e4sst Gewinnen jetzt mehr Luft: Nachzug 1,0 % \u2192 1,2 %. Weil der Trend noch l\u00e4uft, steigt er wieder ein.",
+    "vermieden": false
    }
   ],
-  "gesperrt": true,
-  "treffer": 2,
-  "gesichert": {
-   "tag": "2026-12-06 15:00",
-   "preis": 45956.2109
-  }
+  "gesperrt": false,
+  "treffer": 2
  }
 }
