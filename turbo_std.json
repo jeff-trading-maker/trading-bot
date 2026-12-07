@@ -2,14 +2,14 @@
  "AAPL": {
   "konto": 999.3719313351247,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "hoechst": 358.70001220703125,
   "gesperrt": false
  },
  "MSFT": {
   "konto": 953.0976257929228,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "gesperrt": false,
   "einstieg": 491.7099914550781,
   "einstieg_tag": "2026-11-30 16:30",
@@ -19,7 +19,7 @@
  "NVDA": {
   "konto": 867.7647831001627,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "gesperrt": false,
   "einstieg": 152.00999450683594,
   "einstieg_tag": "2026-11-30 17:30",
@@ -29,7 +29,7 @@
  "GOOGL": {
   "konto": 955.749478951209,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "gesperrt": false,
   "einstieg": 286.7250061035156,
   "einstieg_tag": "2026-11-30 15:30",
@@ -39,7 +39,7 @@
  "AMZN": {
   "konto": 1001.197623377058,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "gesperrt": false,
   "einstieg": 254.77999877929688,
   "einstieg_tag": "2026-11-27 17:30",
@@ -49,31 +49,34 @@
  "JPM": {
   "konto": 983.0338415939719,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "hoechst": 327.55999755859375,
   "gesperrt": false
  },
  "KO": {
   "konto": 3.753688793040055e-05,
   "anteile": 10.453032,
-  "letzter_tag": "2026-12-04 21:30",
-  "hoechst": 95.91500091552734,
+  "letzter_tag": "2026-12-07 16:30",
+  "hoechst": 96.5,
   "gesperrt": false,
   "einstieg": 94.84500122070312,
   "einstieg_tag": "2026-12-03 20:30",
   "einstieg_abstand": 0.01
  },
  "XOM": {
-  "konto": 1015.004831530675,
-  "anteile": 0.0,
-  "letzter_tag": "2026-12-04 21:30",
-  "hoechst": 164.63999938964844,
-  "gesperrt": false
+  "konto": 8.454037117644475e-05,
+  "anteile": 6.183436,
+  "letzter_tag": "2026-12-07 16:30",
+  "hoechst": 163.98500061035156,
+  "gesperrt": false,
+  "einstieg": 163.98500061035156,
+  "einstieg_tag": "2026-12-07 15:30",
+  "einstieg_abstand": 0.02
  },
  "GLD": {
   "konto": 0.00032418909313491895,
   "anteile": 2.911899,
-  "letzter_tag": "2026-12-04 21:30",
+  "letzter_tag": "2026-12-07 16:30",
   "einstieg": 333.80999755859375,
   "einstieg_tag": "2026-12-02 16:30",
   "einstieg_abstand": 0.06,
@@ -83,7 +86,7 @@
  "BTC-USD": {
   "konto": 1009.7295302103365,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07 15:00",
+  "letzter_tag": "2026-12-07 17:00",
   "hoechst": 48565.1015625,
   "gesperrt": false,
   "einstieg": 44093.62109375,
