@@ -317,11 +317,11 @@
  "BTC-USD": {
   "konto": 0.0200209922780914,
   "anteile": 0.02117,
-  "letzter_tag": "2026-12-07 01:00",
+  "letzter_tag": "2026-12-07 03:00",
   "einstieg": 46668.76171875,
   "einstieg_tag": "2026-12-06 17:00",
   "einstieg_abstand": 4.14,
-  "hoechst": 46751.30078125,
+  "hoechst": 47193.80078125,
   "fehler": 4,
   "vorsicht": 0.1,
   "nachzug": 1.2,
