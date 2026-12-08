@@ -2,48 +2,48 @@
  "AAPL": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "MSFT": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "NVDA": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "GOOGL": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "AMZN": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07",
+  "letzter_tag": "2026-12-08",
   "gesperrt": false
  },
  "JPM": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "KO": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "XOM": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "GLD": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-07"
+  "letzter_tag": "2026-12-08"
  },
  "BTC-USD": {
   "konto": 1000,
