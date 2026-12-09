@@ -2,7 +2,7 @@
  "AAPL": {
   "konto": 6.799309278449073e-05,
   "anteile": 2.822114,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "einstieg": 348.04010009765625,
   "einstieg_tag": "2026-12-07 19:30",
   "einstieg_abstand": 0.2,
@@ -37,7 +37,7 @@
  "MSFT": {
   "konto": 958.305547601283,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "gesperrt": false,
   "einstieg": 467.9198913574219,
   "einstieg_tag": "2026-12-08 16:30",
@@ -92,12 +92,12 @@
  "NVDA": {
   "konto": 0.00010725830907176714,
   "anteile": 7.567116,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "gesperrt": false,
   "einstieg": 132.33999633789062,
   "einstieg_tag": "2026-12-09 18:30",
   "einstieg_abstand": 0.37,
-  "hoechst": 132.33999633789062,
+  "hoechst": 132.9600067138672,
   "treffer": 1,
   "vorsicht": 0.0,
   "nachzug": null,
@@ -127,7 +127,7 @@
  "GOOGL": {
   "konto": 1013.58188582694,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "gesperrt": false,
   "einstieg": 288.2650146484375,
   "einstieg_tag": "2026-12-07 19:30",
@@ -181,16 +181,16 @@
   "fehler": 1
  },
  "AMZN": {
-  "konto": 1.0025385790868313e-05,
-  "anteile": 3.925994,
-  "letzter_tag": "2026-12-09 19:30",
+  "konto": 998.2839748048852,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-09 21:30",
   "gesperrt": false,
   "einstieg": 258.44500732421875,
   "einstieg_tag": "2026-12-08 16:30",
   "einstieg_abstand": 0.17,
   "hoechst": 260.25,
   "treffer": 1,
-  "vorsicht": 0.0,
+  "vorsicht": 0.1,
   "nachzug": null,
   "lektionen": [
    {
@@ -212,13 +212,34 @@
     "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 3,1 % im Plus.",
     "gelernt": "Regeln bleiben gleich.",
     "vermieden": false
+   },
+   {
+    "von": "2026-12-08 16:30",
+    "bis": "2026-12-09 20:30",
+    "kauf": 258.445,
+    "verkauf": 254.53,
+    "erg": -1.71,
+    "dauer": 11,
+    "hoch": 0.7,
+    "tief": -1.51,
+    "abstand": 0.17,
+    "vorher": 0.0,
+    "nachher": 0.1,
+    "nz_vorher": null,
+    "nz_nachher": null,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,5 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,1 % Abstand statt 0 %. Diesen Kauf h\u00e4tte er auch mit der neuen Regel gemacht.",
+    "vermieden": false
    }
-  ]
+  ],
+  "fehler": 1
  },
  "JPM": {
   "konto": 1005.1953558260277,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "einstieg": 317.0199890136719,
   "einstieg_tag": "2026-11-25 21:30",
   "einstieg_abstand": 0.02,
@@ -253,7 +274,7 @@
  "KO": {
   "konto": 992.1259037604963,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-09 19:30",
+  "letzter_tag": "2026-12-09 21:30",
   "einstieg": 95.91500091552734,
   "einstieg_tag": "2026-12-04 15:30",
   "einstieg_abstand": 0.26,
@@ -306,15 +327,15 @@
   "gesperrt": false
  },
  "XOM": {
-  "konto": 2.3906416345198522e-05,
-  "anteile": 6.230155,
-  "letzter_tag": "2026-12-09 19:30",
+  "konto": 1016.4291751482373,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-09 21:30",
   "einstieg": 163.98500061035156,
   "einstieg_tag": "2026-12-07 15:30",
   "einstieg_abstand": 0.02,
   "hoechst": 164.0850067138672,
   "treffer": 1,
-  "vorsicht": 0.0,
+  "vorsicht": 0.1,
   "nachzug": null,
   "lektionen": [
    {
@@ -336,21 +357,42 @@
     "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 4,1 % im Plus.",
     "gelernt": "Regeln bleiben gleich.",
     "vermieden": false
+   },
+   {
+    "von": "2026-12-07 15:30",
+    "bis": "2026-12-09 21:30",
+    "kauf": 163.985,
+    "verkauf": 163.31,
+    "erg": -0.61,
+    "dauer": 20,
+    "hoch": 0.06,
+    "tief": -1.32,
+    "abstand": 0.02,
+    "vorher": 0.0,
+    "nachher": 0.1,
+    "nz_vorher": null,
+    "nz_nachher": null,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,3 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,1 % Abstand statt 0 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
+    "vermieden": true
    }
   ],
-  "gesperrt": false
+  "gesperrt": false,
+  "fehler": 1
  },
  "GLD": {
-  "konto": 0.00018406667504677898,
-  "anteile": 2.952881,
-  "letzter_tag": "2026-12-09 19:30",
+  "konto": 0.0001882766080143483,
+  "anteile": 2.88463,
+  "letzter_tag": "2026-12-09 21:30",
   "gesperrt": false,
-  "einstieg": 346.5899963378906,
-  "einstieg_tag": "2026-12-09 16:30",
-  "einstieg_abstand": 0.07,
-  "hoechst": 346.5899963378906,
-  "fehler": 1,
-  "vorsicht": 0.05,
+  "einstieg": 352.7699890136719,
+  "einstieg_tag": "2026-12-09 21:30",
+  "einstieg_abstand": 0.22,
+  "hoechst": 352.7699890136719,
+  "fehler": 2,
+  "vorsicht": 0.15,
   "nachzug": null,
   "lektionen": [
    {
@@ -392,6 +434,26 @@
     "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 3,9 % im Plus.",
     "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,05 % Abstand.",
     "vermieden": false
+   },
+   {
+    "von": "2026-12-09 16:30",
+    "bis": "2026-12-09 20:30",
+    "kauf": 346.59,
+    "verkauf": 345.3062,
+    "erg": -0.57,
+    "dauer": 4,
+    "hoch": 0.0,
+    "tief": -1.36,
+    "abstand": 0.07,
+    "vorher": 0.05,
+    "nachher": 0.15,
+    "nz_vorher": null,
+    "nz_nachher": null,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,4 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,15 % Abstand statt 0,05 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
+    "vermieden": true
    }
   ],
   "treffer": 1
@@ -399,7 +461,7 @@
  "BTC-USD": {
   "konto": 1006.3633122301808,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-09 20:00",
+  "letzter_tag": "2026-12-09 22:00",
   "einstieg": 47526.5390625,
   "einstieg_tag": "2026-12-08 23:00",
   "einstieg_abstand": 0.41,
