@@ -105,3 +105,4 @@
 2026-12-09 | KO | Kurs 96.08 | SHORT 10.216262 | Konto 1963.16 | Anteile -10.216262 | Gesamtwert 981.58
 2026-12-09 | XOM | Kurs 163.31 | abwarten | Konto 1998.00 | Anteile -6.319591 | Gesamtwert 965.95
 2026-12-09 | GLD | Kurs 352.71 | abwarten | Konto 1998.00 | Anteile -3.05085 | Gesamtwert 921.94
+2026-12-09 | BTC-USD | Kurs 50420.13 | abwarten | Konto 1997.96 | Anteile -0.016545 | Gesamtwert 1163.76
