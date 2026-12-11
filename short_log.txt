@@ -132,3 +132,4 @@
 2026-12-10 | XOM | Kurs 161.01 | abwarten | Konto 1998.00 | Anteile -6.367119 | Gesamtwert 972.83
 2026-12-10 | GLD | Kurs 338.14 | abwarten | Konto 1998.00 | Anteile -2.999822 | Gesamtwert 983.64
 2026-12-10 | BTC-USD | Kurs 47129.91 | abwarten | Konto 1997.96 | Anteile -0.01632 | Gesamtwert 1228.80
+2026-12-10 | NVDA | Kurs 125.57 | abwarten | Konto 1998.00 | Anteile -6.052717 | Gesamtwert 1237.96
