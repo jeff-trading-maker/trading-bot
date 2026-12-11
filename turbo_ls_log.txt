@@ -1003,3 +1003,5 @@
 2026-12-10 21:30 | GLD | Kurs 338.19 | abwarten | Konto 1846.32 | Anteile -2.697094 | Gesamtwert 934.19
 2026-12-10 22:00 | BTC-USD | Kurs 47328.76 | abwarten | Konto 2196.30 | Anteile -0.022467 | Gesamtwert 1132.96
 2026-12-10 23:00 | BTC-USD | Kurs 46932.80 | abwarten | Konto 2196.30 | Anteile -0.022467 | Gesamtwert 1141.86
+2026-12-11 00:00 | BTC-USD | Kurs 47107.71 | abwarten | Konto 2196.30 | Anteile -0.022467 | Gesamtwert 1137.93
+2026-12-11 01:00 | BTC-USD | Kurs 47318.88 | abwarten | Konto 2196.30 | Anteile -0.022467 | Gesamtwert 1133.18
