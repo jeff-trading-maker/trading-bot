@@ -520,15 +520,15 @@
   "treffer": 1
  },
  "BTC-USD": {
-  "konto": 0.0030736969155213956,
-  "anteile": 0.021067,
-  "letzter_tag": "2026-12-13 11:00",
+  "konto": 1004.7125672849936,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-13 13:00",
   "einstieg": 48416.109375,
   "einstieg_tag": "2026-12-13 06:00",
   "einstieg_abstand": 0.34,
   "hoechst": 48628.05078125,
-  "fehler": 6,
-  "vorsicht": 0.15,
+  "fehler": 7,
+  "vorsicht": 0.25,
   "nachzug": 1.2,
   "lektionen": [
    {
@@ -749,6 +749,26 @@
     "typ": "Gewinn",
     "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 2,0 % im Plus.",
     "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,15 % Abstand.",
+    "vermieden": false
+   },
+   {
+    "von": "2026-12-13 06:00",
+    "bis": "2026-12-13 13:00",
+    "kauf": 48416.1094,
+    "verkauf": 47738.8906,
+    "erg": -1.6,
+    "dauer": 7,
+    "hoch": 0.44,
+    "tief": -1.55,
+    "abstand": 0.34,
+    "vorher": 0.15,
+    "nachher": 0.25,
+    "nz_vorher": 1.2,
+    "nz_nachher": 1.2,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,6 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,25 % Abstand statt 0,15 %. Diesen Kauf h\u00e4tte er auch mit der neuen Regel gemacht.",
     "vermieden": false
    }
   ],
