@@ -153,3 +153,4 @@
 2026-12-16 | KO | Kurs 93.14 | abwarten | Konto 982.56 | Anteile 0 | Gesamtwert 982.56
 2026-12-16 | XOM | Kurs 146.90 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
 2026-12-16 | GLD | Kurs 335.09 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
+2026-12-16 | GOOGL | Kurs 266.00 | abwarten | Konto 941.66 | Anteile 0 | Gesamtwert 941.66
