@@ -174,3 +174,4 @@
 2026-12-16 | XOM | Kurs 146.90 | abwarten | Konto 1998.00 | Anteile -6.367119 | Gesamtwert 1062.67
 2026-12-16 | GLD | Kurs 335.09 | abwarten | Konto 1998.00 | Anteile -2.999822 | Gesamtwert 992.79
 2026-12-16 | GOOGL | Kurs 266.00 | abwarten | Konto 1990.89 | Anteile -3.733999 | Gesamtwert 997.65
+2026-12-16 | BTC-USD | Kurs 43893.16 | abwarten | Konto 1997.96 | Anteile -0.01632 | Gesamtwert 1281.63
