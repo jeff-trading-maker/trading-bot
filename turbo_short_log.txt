@@ -1516,3 +1516,4 @@
 2026-12-17 09:00 | BTC-USD | Kurs 44850.60 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
 2026-12-17 10:00 | BTC-USD | Kurs 44906.70 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
 2026-12-17 11:00 | BTC-USD | Kurs 45375.24 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
+2026-12-17 12:00 | BTC-USD | Kurs 45705.68 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
