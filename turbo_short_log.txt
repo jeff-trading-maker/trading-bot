@@ -1590,3 +1590,4 @@
 2026-12-17 21:30 | GLD | Kurs 339.14 | abwarten | Konto 913.14 | Anteile 0 | Gesamtwert 913.14
 2026-12-17 21:00 | BTC-USD | Kurs 46062.04 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
 2026-12-17 22:00 | BTC-USD | Kurs 45927.52 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
+2026-12-17 23:00 | BTC-USD | Kurs 45668.50 | abwarten | Konto 1204.02 | Anteile 0 | Gesamtwert 1204.02
