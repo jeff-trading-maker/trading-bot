@@ -580,15 +580,15 @@
   "treffer": 1
  },
  "BTC-USD": {
-  "konto": 0.039253277177749624,
-  "anteile": 0.021922,
-  "letzter_tag": "2026-12-19 20:00",
+  "konto": 1028.4699958556466,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-19 21:00",
   "einstieg": 45615.53125,
   "einstieg_tag": "2026-12-18 18:00",
   "einstieg_abstand": 0.47,
   "hoechst": 47266.05859375,
   "fehler": 8,
-  "vorsicht": 0.25,
+  "vorsicht": 0.2,
   "nachzug": 1.2,
   "lektionen": [
    {
@@ -890,9 +890,29 @@
     "warum": "Er lag bis zu 2,8 % im Plus. Als der Kurs 1,2 % unter den H\u00f6chststand fiel, hat er verkauft und 1,3 % behalten.",
     "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,25 % Abstand.",
     "vermieden": false
+   },
+   {
+    "von": "2026-12-18 18:00",
+    "bis": "2026-12-19 21:00",
+    "kauf": 45615.5312,
+    "verkauf": 46960.1406,
+    "erg": 2.74,
+    "dauer": 27,
+    "hoch": 3.62,
+    "tief": -0.02,
+    "abstand": 0.47,
+    "vorher": 0.25,
+    "nachher": 0.2,
+    "nz_vorher": 1.2,
+    "nz_nachher": 1.2,
+    "hebel": "vorsicht",
+    "typ": "Gewinn",
+    "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 3,6 % im Plus.",
+    "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,2 % Abstand.",
+    "vermieden": false
    }
   ],
   "gesperrt": false,
-  "treffer": 7
+  "treffer": 8
  }
 }
