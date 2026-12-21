@@ -1729,3 +1729,4 @@
 2026-12-21 00:00 | BTC-USD | Kurs 46374.60 | SHORT 0.025233 | Konto 2340.37 | Anteile -0.025233 | Gesamtwert 1170.20
 2026-12-21 01:00 | BTC-USD | Kurs 45957.70 | abwarten | Konto 2340.37 | Anteile -0.025233 | Gesamtwert 1180.72
 2026-12-21 02:00 | BTC-USD | Kurs 46060.65 | abwarten | Konto 2340.37 | Anteile -0.025233 | Gesamtwert 1178.12
+2026-12-21 03:00 | BTC-USD | Kurs 45599.45 | abwarten | Konto 2340.37 | Anteile -0.025233 | Gesamtwert 1189.76
