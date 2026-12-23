@@ -1984,3 +1984,4 @@
 2026-12-23 21:30 | XOM | Kurs 159.23 | abwarten | Konto 1056.11 | Anteile 0 | Gesamtwert 1056.11
 2026-12-23 21:30 | GLD | Kurs 331.28 | GEDECKT 2.732193 | Konto 918.42 | Anteile 0 | Gesamtwert 918.42
 2026-12-23 21:00 | BTC-USD | Kurs 47134.23 | abwarten | Konto 2366.46 | Anteile -0.025264 | Gesamtwert 1175.66
+2026-12-23 22:00 | BTC-USD | Kurs 46900.43 | abwarten | Konto 2366.46 | Anteile -0.025264 | Gesamtwert 1181.56
