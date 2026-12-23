@@ -2,7 +2,7 @@
  "AAPL": {
   "konto": 1016.0165747295509,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "einstieg": 328.7099914550781,
   "einstieg_tag": "2026-12-17 19:30",
   "einstieg_abstand": 0.12,
@@ -82,7 +82,7 @@
  "MSFT": {
   "konto": 992.9540457398623,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "gesperrt": false,
   "einstieg": 440.4224853515625,
   "einstieg_tag": "2026-12-17 16:30",
@@ -158,7 +158,7 @@
  "NVDA": {
   "konto": 980.0880268980012,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "gesperrt": false,
   "einstieg": 132.88999938964844,
   "einstieg_tag": "2026-12-17 15:30",
@@ -232,16 +232,16 @@
   "fehler": 1
  },
  "GOOGL": {
-  "konto": 0.0002337296741643513,
-  "anteile": 3.669327,
-  "letzter_tag": "2026-12-23 17:30",
+  "konto": 1058.532159689766,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-23 18:30",
   "gesperrt": false,
   "einstieg": 275.9549865722656,
   "einstieg_tag": "2026-12-17 15:30",
   "einstieg_abstand": 0.63,
   "hoechst": 295.5,
-  "treffer": 1,
-  "vorsicht": 0.1,
+  "treffer": 2,
+  "vorsicht": 0.05,
   "nachzug": null,
   "lektionen": [
    {
@@ -283,6 +283,26 @@
     "warum": "Er hat gekauft, obwohl \u00d85 nur 0,05 % \u00fcber \u00d820 lag. Der Aufw\u00e4rtstrend war also kaum zu erkennen und drehte schon nach 1 Stunden wieder.",
     "gelernt": "Er kauft diese Aktie jetzt erst ab 0,1 % Abstand statt 0 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
     "vermieden": true
+   },
+   {
+    "von": "2026-12-17 15:30",
+    "bis": "2026-12-23 18:30",
+    "kauf": 275.955,
+    "verkauf": 288.77,
+    "erg": 4.43,
+    "dauer": 31,
+    "hoch": 7.08,
+    "tief": 0.0,
+    "abstand": 0.63,
+    "vorher": 0.1,
+    "nachher": 0.05,
+    "nz_vorher": null,
+    "nz_nachher": null,
+    "hebel": "vorsicht",
+    "typ": "Gewinn",
+    "warum": "Der Trend hat gehalten, er lag zwischendurch sogar 7,1 % im Plus.",
+    "gelernt": "Etwas mutiger: Er kauft jetzt schon ab 0,05 % Abstand.",
+    "vermieden": false
    }
   ],
   "fehler": 1
@@ -290,7 +310,7 @@
  "AMZN": {
   "konto": 5.459345572944585e-05,
   "anteile": 3.822362,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "gesperrt": false,
   "einstieg": 257.94000244140625,
   "einstieg_tag": "2026-12-17 16:30",
@@ -366,11 +386,11 @@
  "JPM": {
   "konto": 8.395156351070909e-05,
   "anteile": 3.366549,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "einstieg": 298.2850036621094,
   "einstieg_tag": "2026-12-17 15:30",
   "einstieg_abstand": 0.16,
-  "hoechst": 308.2449951171875,
+  "hoechst": 309.2799987792969,
   "treffer": 1,
   "vorsicht": 0.0,
   "nachzug": null,
@@ -401,7 +421,7 @@
  "KO": {
   "konto": 8.476350853925396e-05,
   "anteile": 10.406839,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "einstieg": 93.76740264892578,
   "einstieg_tag": "2026-12-23 15:30",
   "einstieg_abstand": 0.28,
@@ -476,7 +496,7 @@
  "XOM": {
   "konto": 1.1398237347748363e-05,
   "anteile": 6.769425,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "einstieg": 150.0,
   "einstieg_tag": "2026-12-17 17:30",
   "einstieg_abstand": 0.22,
@@ -532,7 +552,7 @@
  "GLD": {
   "konto": 940.9103201686765,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 17:30",
+  "letzter_tag": "2026-12-23 18:30",
   "gesperrt": false,
   "einstieg": 339.5397033691406,
   "einstieg_tag": "2026-12-17 19:30",
@@ -668,7 +688,7 @@
  "BTC-USD": {
   "konto": 1051.125425246557,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 17:00",
+  "letzter_tag": "2026-12-23 18:00",
   "einstieg": 45224.66015625,
   "einstieg_tag": "2026-12-22 12:00",
   "einstieg_abstand": 0.44,
