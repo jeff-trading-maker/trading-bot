@@ -647,7 +647,7 @@
  "BTC-USD": {
   "konto": 1051.125425246557,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-23 13:00",
+  "letzter_tag": "2026-12-23 14:00",
   "einstieg": 45224.66015625,
   "einstieg_tag": "2026-12-22 12:00",
   "einstieg_abstand": 0.44,
@@ -1037,11 +1037,7 @@
     "vermieden": false
    }
   ],
-  "gesperrt": true,
-  "treffer": 9,
-  "gesichert": {
-   "tag": "2026-12-23 01:00",
-   "preis": 47430.1016
-  }
+  "gesperrt": false,
+  "treffer": 9
  }
 }
