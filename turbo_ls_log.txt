@@ -1903,3 +1903,15 @@
 2026-12-23 20:30 | XOM | Kurs 159.01 | abwarten | Konto 0.00 | Anteile 7.206898 | Gesamtwert 1145.97
 2026-12-23 20:30 | GLD | Kurs 331.02 | abwarten | Konto 1713.25 | Anteile -2.565664 | Gesamtwert 863.96
 2026-12-23 20:00 | BTC-USD | Kurs 47028.86 | abwarten | Konto 2311.12 | Anteile -0.024673 | Gesamtwert 1150.78
+2026-12-23 21:30 | AAPL | Kurs 342.34 | abwarten | Konto 0.00 | Anteile 3.167813 | Gesamtwert 1084.47
+2026-12-23 21:30 | MSFT | Kurs 460.10 | abwarten | Konto 2130.16 | Anteile -2.32926 | Gesamtwert 1058.46
+2026-12-23 21:30 | NVDA | Kurs 140.72 | GEDECKT 7.274603 | Konto 0.00 | Anteile 6.711713 | Gesamtwert 944.47
+2026-12-23 21:30 | NVDA | Kurs 140.72 | GEKAUFT 6.711713 | Konto 0.00 | Anteile 6.711713 | Gesamtwert 944.47
+2026-12-23 21:30 | GOOGL | Kurs 289.36 | abwarten | Konto 2106.94 | Anteile -3.648122 | Gesamtwert 1051.32
+2026-12-23 21:30 | AMZN | Kurs 273.20 | abwarten | Konto 0.00 | Anteile 3.508382 | Gesamtwert 958.49
+2026-12-23 21:30 | JPM | Kurs 308.88 | abwarten | Konto 0.00 | Anteile 3.581444 | Gesamtwert 1106.24
+2026-12-23 21:30 | KO | Kurs 93.59 | abwarten | Konto 0.00 | Anteile 10.920727 | Gesamtwert 1022.07
+2026-12-23 21:30 | XOM | Kurs 159.23 | abwarten | Konto 0.00 | Anteile 7.206898 | Gesamtwert 1147.52
+2026-12-23 21:30 | GLD | Kurs 331.28 | GEDECKT 2.565664 | Konto 0.00 | Anteile 2.600771 | Gesamtwert 861.58
+2026-12-23 21:30 | GLD | Kurs 331.28 | GEKAUFT 2.600771 | Konto 0.00 | Anteile 2.600771 | Gesamtwert 861.58
+2026-12-23 21:00 | BTC-USD | Kurs 47134.23 | abwarten | Konto 2311.12 | Anteile -0.024673 | Gesamtwert 1148.18
