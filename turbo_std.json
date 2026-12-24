@@ -90,13 +90,13 @@
   "gesperrt": false
  },
  "BTC-USD": {
-  "konto": 996.7448569782053,
-  "anteile": 0.0,
-  "letzter_tag": "2026-12-24 02:00",
-  "hoechst": 47053.2109375,
+  "konto": 0.014411329767995085,
+  "anteile": 0.021136,
+  "letzter_tag": "2026-12-24 03:00",
+  "hoechst": 47110.83984375,
   "gesperrt": false,
-  "einstieg": 47002.859375,
-  "einstieg_tag": "2026-12-24 00:00",
-  "einstieg_abstand": 0.01
+  "einstieg": 47110.83984375,
+  "einstieg_tag": "2026-12-24 03:00",
+  "einstieg_abstand": 0.07
  }
 }
