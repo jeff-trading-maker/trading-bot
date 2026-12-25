@@ -702,16 +702,16 @@
   "treffer": 1
  },
  "BTC-USD": {
-  "konto": 0.02765066163146912,
-  "anteile": 0.021682,
-  "letzter_tag": "2026-12-25 16:00",
+  "konto": 1069.4423939487408,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-25 21:00",
   "einstieg": 49311.01171875,
   "einstieg_tag": "2026-12-25 01:00",
   "einstieg_abstand": 0.46,
   "hoechst": 50392.8203125,
-  "fehler": 11,
+  "fehler": 12,
   "vorsicht": 0.3,
-  "nachzug": 1.4,
+  "nachzug": 1.2,
   "lektionen": [
    {
     "von": "2026-11-26 12:00",
@@ -1131,6 +1131,26 @@
     "typ": "Zu fr\u00fch gesichert",
     "warum": "Er hat den Gewinn gesichert, aber der Trend lief weiter. Der Kurs stieg danach noch um 1,4 %, das hat er verpasst.",
     "gelernt": "Er l\u00e4sst Gewinnen jetzt mehr Luft: Nachzug 1,2 % \u2192 1,4 %. Weil der Trend noch l\u00e4uft, steigt er wieder ein.",
+    "vermieden": false
+   },
+   {
+    "von": "2026-12-25 01:00",
+    "bis": "2026-12-25 18:00",
+    "kauf": 49311.0117,
+    "verkauf": 49372.0703,
+    "erg": -0.08,
+    "dauer": 17,
+    "hoch": 2.19,
+    "tief": -0.01,
+    "abstand": 0.46,
+    "vorher": 0.3,
+    "nachher": 0.3,
+    "nz_vorher": 1.4,
+    "nz_nachher": 1.2,
+    "hebel": "nachzug",
+    "typ": "Gewinn verschenkt",
+    "warum": "Er lag zwischendurch 2,2 % im Plus, hat aber nicht verkauft. Bis \u00d85 unter \u00d820 gefallen war, war der Gewinn wieder weg.",
+    "gelernt": "Er sichert Gewinne jetzt fr\u00fcher: Nachzug 1,4 % \u2192 1,2 %. In dieser Runde h\u00e4tte auch das nicht geholfen.",
     "vermieden": false
    }
   ],
