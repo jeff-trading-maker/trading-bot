@@ -225,3 +225,4 @@
 2026-12-24 | GLD | Kurs 332.44 | abwarten | Konto 1998.00 | Anteile -3.05085 | Gesamtwert 983.78
 2026-12-24 | BTC-USD | Kurs 49187.50 | abwarten | Konto 1997.96 | Anteile -0.016545 | Gesamtwert 1184.15
 2026-12-24 | NVDA | Kurs 141.83 | abwarten | Konto 1998.00 | Anteile -6.691232 | Gesamtwert 1048.98
+2026-12-25 | BTC-USD | Kurs 49856.13 | abwarten | Konto 1997.96 | Anteile -0.016545 | Gesamtwert 1173.09
