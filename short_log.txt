@@ -239,3 +239,4 @@
 2026-12-24 | NVDA | Kurs 141.83 | abwarten | Konto 1998.00 | Anteile -6.052717 | Gesamtwert 1139.55
 2026-12-25 | BTC-USD | Kurs 49856.13 | abwarten | Konto 1997.96 | Anteile -0.01632 | Gesamtwert 1184.31
 2026-12-26 | BTC-USD | Kurs 49297.64 | abwarten | Konto 1997.96 | Anteile -0.01632 | Gesamtwert 1193.43
+2026-12-27 | BTC-USD | Kurs 49158.53 | abwarten | Konto 1997.96 | Anteile -0.01632 | Gesamtwert 1195.70
