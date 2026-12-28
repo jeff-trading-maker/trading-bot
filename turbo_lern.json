@@ -702,15 +702,15 @@
   "treffer": 1
  },
  "BTC-USD": {
-  "konto": 0.026745287979338173,
-  "anteile": 0.021355,
-  "letzter_tag": "2026-12-27 23:00",
+  "konto": 1050.6890945839948,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-28 05:00",
   "einstieg": 49758.98046875,
   "einstieg_tag": "2026-12-27 11:00",
   "einstieg_abstand": 0.46,
   "hoechst": 50170.390625,
-  "fehler": 13,
-  "vorsicht": 0.4,
+  "fehler": 14,
+  "vorsicht": 0.5,
   "nachzug": 1.2,
   "lektionen": [
    {
@@ -1171,6 +1171,26 @@
     "typ": "Trend zu Ende",
     "warum": "Der Kurs fiel nach dem Kauf um bis zu 0,45 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
     "gelernt": "Er kauft diese Aktie jetzt erst ab 0,4 % Abstand statt 0,3 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
+    "vermieden": true
+   },
+   {
+    "von": "2026-12-27 11:00",
+    "bis": "2026-12-28 00:00",
+    "kauf": 49758.9805,
+    "verkauf": 49249.0781,
+    "erg": -1.22,
+    "dauer": 13,
+    "hoch": 0.83,
+    "tief": -1.02,
+    "abstand": 0.46,
+    "vorher": 0.4,
+    "nachher": 0.5,
+    "nz_vorher": 1.2,
+    "nz_nachher": 1.2,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,0 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,5 % Abstand statt 0,4 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
     "vermieden": true
    }
   ],
