@@ -2,7 +2,7 @@
  "AAPL": {
   "konto": 9.851424044882151e-05,
   "anteile": 2.945491,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "einstieg": 344.5950012207031,
   "einstieg_tag": "2026-12-24 15:30",
   "einstieg_abstand": 0.32,
@@ -98,7 +98,7 @@
  "MSFT": {
   "konto": 8.758012461385078e-05,
   "anteile": 2.138356,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "gesperrt": false,
   "einstieg": 463.8900146484375,
   "einstieg_tag": "2026-12-24 15:30",
@@ -174,7 +174,7 @@
  "NVDA": {
   "konto": 0.00011688331744608149,
   "anteile": 6.957851,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "gesperrt": false,
   "einstieg": 140.72000122070312,
   "einstieg_tag": "2026-12-23 21:30",
@@ -250,7 +250,7 @@
  "GOOGL": {
   "konto": 4.623457402885833e-05,
   "anteile": 3.622605,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "gesperrt": false,
   "einstieg": 291.9100036621094,
   "einstieg_tag": "2026-12-24 15:30",
@@ -326,7 +326,7 @@
  "AMZN": {
   "konto": 5.459345572944585e-05,
   "anteile": 3.822362,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "gesperrt": false,
   "einstieg": 257.94000244140625,
   "einstieg_tag": "2026-12-17 16:30",
@@ -402,7 +402,7 @@
  "JPM": {
   "konto": 8.395156351070909e-05,
   "anteile": 3.366549,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "einstieg": 298.2850036621094,
   "einstieg_tag": "2026-12-17 15:30",
   "einstieg_abstand": 0.16,
@@ -437,11 +437,11 @@
  "KO": {
   "konto": 8.476350853925396e-05,
   "anteile": 10.406839,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "einstieg": 93.76740264892578,
   "einstieg_tag": "2026-12-23 15:30",
   "einstieg_abstand": 0.28,
-  "hoechst": 94.71499633789062,
+  "hoechst": 95.11000061035156,
   "fehler": 3,
   "vorsicht": 0.2,
   "nachzug": 1.0,
@@ -512,11 +512,11 @@
  "XOM": {
   "konto": 1.1398237347748363e-05,
   "anteile": 6.769425,
-  "letzter_tag": "2026-12-28 15:30",
+  "letzter_tag": "2026-12-28 21:30",
   "einstieg": 150.0,
   "einstieg_tag": "2026-12-17 17:30",
   "einstieg_abstand": 0.22,
-  "hoechst": 160.58999633789062,
+  "hoechst": 161.39999389648438,
   "treffer": 1,
   "vorsicht": 0.1,
   "nachzug": null,
@@ -566,16 +566,16 @@
   "fehler": 1
  },
  "GLD": {
-  "konto": 0.00028645793486248294,
-  "anteile": 2.824684,
-  "letzter_tag": "2026-12-28 15:30",
+  "konto": 927.7994350781422,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-28 21:30",
   "gesperrt": false,
   "einstieg": 332.7699890136719,
   "einstieg_tag": "2026-12-24 16:30",
   "einstieg_abstand": 0.47,
   "hoechst": 332.7699890136719,
-  "fehler": 5,
-  "vorsicht": 0.45,
+  "fehler": 6,
+  "vorsicht": 0.55,
   "nachzug": null,
   "lektionen": [
    {
@@ -697,6 +697,26 @@
     "warum": "Der Kurs fiel nach dem Kauf um bis zu 2,0 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
     "gelernt": "Er kauft diese Aktie jetzt erst ab 0,45 % Abstand statt 0,35 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
     "vermieden": true
+   },
+   {
+    "von": "2026-12-24 16:30",
+    "bis": "2026-12-28 18:30",
+    "kauf": 332.77,
+    "verkauf": 328.79,
+    "erg": -1.39,
+    "dauer": 5,
+    "hoch": 0.0,
+    "tief": -1.24,
+    "abstand": 0.47,
+    "vorher": 0.45,
+    "nachher": 0.55,
+    "nz_vorher": null,
+    "nz_nachher": null,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,2 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,55 % Abstand statt 0,45 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
+    "vermieden": true
    }
   ],
   "treffer": 1
@@ -704,7 +724,7 @@
  "BTC-USD": {
   "konto": 1050.6890945839948,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-28 16:00",
+  "letzter_tag": "2026-12-28 23:00",
   "einstieg": 49758.98046875,
   "einstieg_tag": "2026-12-27 11:00",
   "einstieg_abstand": 0.46,
