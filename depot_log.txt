@@ -260,3 +260,4 @@
 2026-12-28 | KO | Kurs 94.86 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
 2026-12-28 | XOM | Kurs 161.40 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
 2026-12-28 | GLD | Kurs 329.02 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
+2026-12-28 | BTC-USD | Kurs 48965.03 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
