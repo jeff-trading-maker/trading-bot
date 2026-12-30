@@ -248,3 +248,4 @@
 2026-12-29 | XOM | Kurs 162.84 | abwarten | Konto 1998.00 | Anteile -6.319591 | Gesamtwert 968.92
 2026-12-29 | GLD | Kurs 324.24 | abwarten | Konto 1998.00 | Anteile -3.05085 | Gesamtwert 1008.79
 2026-12-29 | BTC-USD | Kurs 48050.00 | abwarten | Konto 1997.96 | Anteile -0.016545 | Gesamtwert 1202.97
+2026-12-29 | JPM | Kurs 311.19 | abwarten | Konto 1998.00 | Anteile -3.154009 | Gesamtwert 1016.51
