@@ -2,7 +2,7 @@
  "AAPL": {
   "konto": 1010.5732082137065,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "einstieg": 344.5950012207031,
   "einstieg_tag": "2026-12-24 15:30",
   "einstieg_abstand": 0.32,
@@ -118,7 +118,7 @@
  "MSFT": {
   "konto": 982.0620654874921,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "gesperrt": false,
   "einstieg": 463.8900146484375,
   "einstieg_tag": "2026-12-24 15:30",
@@ -214,7 +214,7 @@
  "NVDA": {
   "konto": 972.3646916807209,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "gesperrt": false,
   "einstieg": 140.72000122070312,
   "einstieg_tag": "2026-12-23 21:30",
@@ -310,7 +310,7 @@
  "GOOGL": {
   "konto": 1035.5718364753084,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "gesperrt": false,
   "einstieg": 291.9100036621094,
   "einstieg_tag": "2026-12-24 15:30",
@@ -406,7 +406,7 @@
  "AMZN": {
   "konto": 1043.9124394751088,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "gesperrt": false,
   "einstieg": 257.94000244140625,
   "einstieg_tag": "2026-12-17 16:30",
@@ -502,7 +502,7 @@
  "JPM": {
   "konto": 1043.6221402138383,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "einstieg": 298.2850036621094,
   "einstieg_tag": "2026-12-17 15:30",
   "einstieg_abstand": 0.16,
@@ -557,7 +557,7 @@
  "KO": {
   "konto": 978.9801287222914,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "einstieg": 93.76740264892578,
   "einstieg_tag": "2026-12-23 15:30",
   "einstieg_abstand": 0.28,
@@ -653,7 +653,7 @@
  "XOM": {
   "konto": 1093.1832438210133,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "einstieg": 150.0,
   "einstieg_tag": "2026-12-17 17:30",
   "einstieg_abstand": 0.22,
@@ -729,7 +729,7 @@
  "GLD": {
   "konto": 927.7994350781422,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30 21:30",
+  "letzter_tag": "2026-12-31 17:30",
   "gesperrt": false,
   "einstieg": 332.7699890136719,
   "einstieg_tag": "2026-12-24 16:30",
@@ -883,37 +883,17 @@
   "treffer": 1
  },
  "BTC-USD": {
-  "konto": 0.044900673678284875,
-  "anteile": 0.020218,
-  "letzter_tag": "2026-12-31 09:00",
+  "konto": 991.7961557449205,
+  "anteile": 0.0,
+  "letzter_tag": "2026-12-31 17:00",
   "einstieg": 50811.05859375,
   "einstieg_tag": "2026-12-31 02:00",
   "einstieg_abstand": 2.18,
   "hoechst": 51352.83984375,
-  "fehler": 16,
-  "vorsicht": 0.7,
+  "fehler": 17,
+  "vorsicht": 0.8,
   "nachzug": 1.2,
   "lektionen": [
-   {
-    "von": "2026-11-27 04:00",
-    "bis": "2026-11-27 15:00",
-    "kauf": 61331.9609,
-    "verkauf": 59113.5117,
-    "erg": -3.81,
-    "dauer": 11,
-    "hoch": 0.59,
-    "tief": -3.62,
-    "abstand": 0.3,
-    "vorher": 0.1,
-    "nachher": 0.2,
-    "nz_vorher": null,
-    "nz_nachher": null,
-    "hebel": "vorsicht",
-    "typ": "Trend zu Ende",
-    "warum": "Der Kurs fiel nach dem Kauf um bis zu 3,6 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
-    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,2 % Abstand statt 0,1 %. Diesen Kauf h\u00e4tte er auch mit der neuen Regel gemacht.",
-    "vermieden": false
-   },
    {
     "von": "2026-11-29 16:00",
     "bis": "2026-11-30 09:00",
@@ -1393,6 +1373,26 @@
     "warum": "Der Kurs fiel nach dem Kauf um bis zu 1,1 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
     "gelernt": "Er kauft diese Aktie jetzt erst ab 0,7 % Abstand statt 0,6 %. Mit dieser Regel h\u00e4tte er den Kauf nicht gemacht.",
     "vermieden": true
+   },
+   {
+    "von": "2026-12-31 02:00",
+    "bis": "2026-12-31 17:00",
+    "kauf": 50811.0586,
+    "verkauf": 49101.9883,
+    "erg": -3.56,
+    "dauer": 15,
+    "hoch": 1.07,
+    "tief": -3.36,
+    "abstand": 2.18,
+    "vorher": 0.7,
+    "nachher": 0.8,
+    "nz_vorher": 1.2,
+    "nz_nachher": 1.2,
+    "hebel": "vorsicht",
+    "typ": "Trend zu Ende",
+    "warum": "Der Kurs fiel nach dem Kauf um bis zu 3,4 % und kam nicht mehr \u00fcber den Kaufkurs. Als er gekauft hat, war der Aufw\u00e4rtstrend schon fast vorbei.",
+    "gelernt": "Er kauft diese Aktie jetzt erst ab 0,8 % Abstand statt 0,7 %. Diesen Kauf h\u00e4tte er auch mit der neuen Regel gemacht.",
+    "vermieden": false
    }
   ],
   "gesperrt": false,
