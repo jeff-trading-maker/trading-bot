@@ -2377,3 +2377,11 @@
 2026-12-30 21:30 | GLD | Kurs 322.24 | abwarten | Konto 1835.01 | Anteile -2.790552 | Gesamtwert 935.78
 2026-12-30 21:00 | BTC-USD | Kurs 48285.00 | SHORT 0.023662 | Konto 2285.09 | Anteile -0.023662 | Gesamtwert 1142.57
 2026-12-31 01:00 | BTC-USD | Kurs 50982.07 | GEDECKT 0.023662 | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 02:00 | BTC-USD | Kurs 50811.06 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 03:00 | BTC-USD | Kurs 50955.58 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 04:00 | BTC-USD | Kurs 51070.08 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 05:00 | BTC-USD | Kurs 51297.21 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 06:00 | BTC-USD | Kurs 51352.84 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 07:00 | BTC-USD | Kurs 50914.02 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 08:00 | BTC-USD | Kurs 51209.06 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54
+2026-12-31 09:00 | BTC-USD | Kurs 50934.41 | abwarten | Konto 1077.54 | Anteile 0 | Gesamtwert 1077.54

@@ -92,8 +92,8 @@
  "BTC-USD": {
   "konto": 0.012460041498798091,
   "anteile": 0.019473,
-  "letzter_tag": "2026-12-31 01:00",
-  "hoechst": 50982.0703125,
+  "letzter_tag": "2026-12-31 09:00",
+  "hoechst": 51352.83984375,
   "gesperrt": false,
   "einstieg": 50982.0703125,
   "einstieg_tag": "2026-12-31 01:00",
