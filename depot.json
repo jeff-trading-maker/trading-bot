@@ -2,23 +2,23 @@
  "AAPL": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30",
+  "letzter_tag": "2026-12-31",
   "gesperrt": false
  },
  "MSFT": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30"
+  "letzter_tag": "2026-12-31"
  },
  "NVDA": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30"
+  "letzter_tag": "2026-12-31"
  },
  "GOOGL": {
   "konto": 0.00026807855056176777,
   "anteile": 3.29442,
-  "letzter_tag": "2026-12-30",
+  "letzter_tag": "2026-12-31",
   "einstieg": 285.54998779296875,
   "einstieg_tag": "2026-12-29",
   "einstieg_abstand": 0.49,
@@ -28,7 +28,7 @@
  "AMZN": {
   "konto": 1007.9864111052402,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30",
+  "letzter_tag": "2026-12-31",
   "gesperrt": false,
   "einstieg": 249.88999938964844,
   "einstieg_tag": "2026-12-10",
@@ -38,28 +38,32 @@
  "JPM": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30"
+  "letzter_tag": "2026-12-31"
  },
  "KO": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30",
+  "letzter_tag": "2026-12-31",
   "gesperrt": false
  },
  "XOM": {
-  "konto": 1000,
-  "anteile": 0.0,
-  "letzter_tag": "2026-12-30"
+  "konto": 0.00013798732879877207,
+  "anteile": 6.101514,
+  "letzter_tag": "2026-12-31",
+  "einstieg": 163.72999572753906,
+  "einstieg_tag": "2026-12-31",
+  "einstieg_abstand": 0.14,
+  "hoechst": 163.72999572753906
  },
  "GLD": {
   "konto": 1000,
   "anteile": 0.0,
-  "letzter_tag": "2026-12-30"
+  "letzter_tag": "2026-12-31"
  },
  "BTC-USD": {
   "konto": 0.03722087218750403,
   "anteile": 0.020004,
-  "letzter_tag": "2026-12-30",
+  "letzter_tag": "2026-12-31",
   "einstieg": 49938.203125,
   "einstieg_tag": "2026-12-30",
   "einstieg_abstand": 0.76,
