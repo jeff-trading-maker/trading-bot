@@ -90,13 +90,13 @@
   "hoechst": 328.0589904785156
  },
  "BTC-USD": {
-  "konto": 948.218204994241,
-  "anteile": 0.0,
-  "letzter_tag": "2027-01-01 06:00",
-  "einstieg": 50982.0703125,
-  "einstieg_tag": "2026-12-31 01:00",
-  "einstieg_abstand": 0.44,
-  "hoechst": 51352.83984375,
+  "konto": 0.04289933853783623,
+  "anteile": 0.01913,
+  "letzter_tag": "2027-01-01 15:00",
+  "einstieg": 49515.3203125,
+  "einstieg_tag": "2027-01-01 11:00",
+  "einstieg_abstand": 0.25,
+  "hoechst": 49515.3203125,
   "gesperrt": false
  }
 }
