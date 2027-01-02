@@ -260,3 +260,4 @@
 2026-12-31 | XOM | Kurs 163.73 | GEKAUFT 6.101514 | Konto 0.00 | Anteile 6.101514 | Gesamtwert 999.00
 2026-12-31 | GLD | Kurs 326.88 | abwarten | Konto 1000.00 | Anteile 0 | Gesamtwert 1000.00
 2026-12-31 | BTC-USD | Kurs 49200.62 | abwarten | Konto 0.04 | Anteile 0.020004 | Gesamtwert 984.25
+2027-01-01 | BTC-USD | Kurs 47345.85 | abwarten | Konto 0.04 | Anteile 0.020004 | Gesamtwert 947.14
