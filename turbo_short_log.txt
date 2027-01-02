@@ -2498,3 +2498,10 @@
 2027-01-02 09:00 | BTC-USD | Kurs 46893.50 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1111.86
 2027-01-02 10:00 | BTC-USD | Kurs 46882.31 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1112.11
 2027-01-02 11:00 | BTC-USD | Kurs 47122.21 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1106.89
+2027-01-02 12:00 | BTC-USD | Kurs 47122.66 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1106.88
+2027-01-02 13:00 | BTC-USD | Kurs 46959.69 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1110.42
+2027-01-02 14:00 | BTC-USD | Kurs 46844.92 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1112.92
+2027-01-02 15:00 | BTC-USD | Kurs 46635.89 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1117.46
+2027-01-02 16:00 | BTC-USD | Kurs 46890.09 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1111.94
+2027-01-02 17:00 | BTC-USD | Kurs 46698.82 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1116.09
+2027-01-02 18:00 | BTC-USD | Kurs 47178.18 | abwarten | Konto 2130.48 | Anteile -0.021722 | Gesamtwert 1105.68
